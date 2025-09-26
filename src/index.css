@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+body {
+  background: black;
+  font-family: 'Press Start 2P', cursive;
+  color: white;
+  overflow: hidden;
+}
+
+/* Moving stars effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent url("https://www.transparenttextures.com/patterns/stardust.png") repeat;
+  z-index: -1;
+  animation: stars 200s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes stars {
+  from { background-position: 0 0; }
+  to   { background-position: -10000px 5000px; }
+}
+
+/* small helper so canvas preview sits nicely centered on small screens */
+.preview-wrap {
+  display: inline-block;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.45);
+  box-shadow: 0 0 30px rgba(34,197,94,0.28);
+}

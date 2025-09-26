@@ -1,0 +1,807 @@
+.role-gen-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.address-box,
+.user-box {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 12px rgba(128, 0, 255, 0.3);
+}
+
+.input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #333;
+  color: white;
+}
+
+.btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #9333ea, #4c1d95);
+  color: white;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.file {
+  margin-top: 1rem;
+  color: #bbb;
+}
+
+.loading {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.holder-card {
+  width: 320px;
+  padding: 2rem 1rem;
+  border-radius: 16px;
+  position: relative;
+  background: linear-gradient(145deg, #2d0a4e, #0c0c0c);
+  text-align: center;
+
+  /* 🌟 Neon border glow */
+  border: 3px solid #9333ea;
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.7),
+              0 0 40px rgba(147, 51, 234, 0.5),
+              0 0 60px rgba(147, 51, 234, 0.3);
+  animation: neonPulse 3s infinite alternate;
+}
+
+@keyframes neonPulse {
+  0% {
+    box-shadow: 0 0 10px rgba(147, 51, 234, 0.6),
+                0 0 20px rgba(147, 51, 234, 0.4),
+                0 0 40px rgba(147, 51, 234, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(147, 51, 234, 1),
+                0 0 50px rgba(147, 51, 234, 0.8),
+                0 0 80px rgba(147, 51, 234, 0.6);
+  }
+}
+
+.logo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 60px;
+}
+
+.user-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #9333ea;
+  margin: 0 auto;
+}
+
+.card-text {
+  margin-top: 1.2rem;
+}
+
+.username {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.role {
+  font-size: 1rem;
+  color: #c084fc;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #00FFA3, #DC1FFF, #0088FF);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: white;
+  min-height: 100vh;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.role-gen-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 0px 0px 15px rgba(0, 0, 0, 0.7);
+}
+
+.input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.input::placeholder {
+  color: #ccc;
+}
+
+.btn {
+  padding: 12px 20px;
+  margin: 10px;
+  background: linear-gradient(90deg, #00FFA3, #DC1FFF);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 0px 10px rgba(220, 31, 255, 0.6);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 20px rgba(0, 255, 163, 0.9);
+}
+
+p {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+}
+
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.holder-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0px 0px 20px rgba(0, 255, 163, 0.5);
+  animation: glowCard 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowCard {
+  0% { box-shadow: 0px 0px 10px rgba(0, 255, 163, 0.4); }
+  100% { box-shadow: 0px 0px 30px rgba(0, 255, 163, 0.9); }
+}
+
+.username {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.role {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #00FFA3;
+}
+
+.role-gen-container {
+  background: linear-gradient(135deg, #00ffa3, #dc1fff);
+  min-height: 100vh;
+  padding: 30px;
+  color: white;
+  font-family: "Arial", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin: 10px 0;
+  width: 300px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+.loading {
+  margin-top: 10px;
+}
+
+.step-box {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card-wrapper {
+  margin-top: 30px;
+}
+
+.holder-card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  width: 350px;
+  position: relative;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.user-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.username {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.role {
+  font-size: 18px;
+  color: #ffd700;
+}
+
+.role-gen-container {
+  background: linear-gradient(135deg, #00ffa3, #dc1fff);
+  min-height: 100vh;
+  padding: 30px;
+  color: white;
+  font-family: "Arial", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.7);
+}
+
+.input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin: 10px 0;
+  width: 300px;
+}
+
+.btn {
+  padding: 12px 22px;
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+.loading {
+  margin-top: 10px;
+}
+
+.step-box {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card-wrapper {
+  margin-top: 30px;
+}
+
+.holder-card {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  position: relative;
+}
+
+.card-header {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #00ffa3;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.user-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00ffa3;
+  margin-bottom: 15px;
+}
+
+.username {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.role {
+  font-size: 18px;
+  color: #ffd700;
+}
+
+/* Card wrapper style */
+.holder-card {
+  background: linear-gradient(145deg, #ff6f00, #ff8f00); /* fox-orange gradient */
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 8px 25px rgba(255, 111, 0, 0.6);
+  position: relative;
+  border: 3px solid #ffffff22; /* subtle white border */
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* Card header styling */
+.card-header {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff8dc; /* creamy tone */
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+/* Fox-ear shapes */
+.card-header::before,
+.card-header::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(45deg, #ff8f00, #ff6f00);
+  border-radius: 50% 50% 0 0;
+  transform: rotate(45deg);
+}
+.card-header::before {
+  left: -30px;
+}
+.card-header::after {
+  right: -30px;
+}
+
+/* Logo style */
+.logo {
+  width: 90px;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  border: 2px solid #fff8dc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* User photo style */
+.user-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff8dc;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Username style */
+.username {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Role style */
+.role {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffd700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Token balance style */
+.holder-card p {
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+/* Card wrapper style */
+.holder-card {
+  background: linear-gradient(145deg, #ff6f00, #ff8f00); /* main fox orange gradient */
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6); /* black shadow for depth */
+  position: relative;
+  border: 3px solid rgba(255, 255, 255, 0.2); /* subtle white border */
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* Card header styling */
+.card-header {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff; /* white text */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* black shadow for pop */
+  position: relative;
+}
+
+/* Fox-ear shapes for vibe */
+.card-header::before,
+.card-header::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(45deg, #ff8f00, #ff6f00);
+  border-radius: 50% 50% 0 0;
+  transform: rotate(45deg);
+}
+.card-header::before {
+  left: -30px;
+}
+.card-header::after {
+  right: -30px;
+}
+
+/* Logo style */
+.logo {
+  width: 90px;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  border: 2px solid #ffffff; /* white border for contrast */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); /* subtle black shadow */
+}
+
+/* User photo style */
+.user-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff; /* white border for clean look */
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Username style */
+.username {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Role style */
+.role {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffd700; /* golden accent for importance */
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Token balance style */
+.holder-card p {
+  font-size: 16px;
+  margin-top: 8px;
+  color: #f5f5f5; /* soft white for readability */
+}
+
+.holder-card {
+  background: url('/images/fox-fur-texture.png') center/cover no-repeat, linear-gradient(145deg, #ff6f00, #ff8f00);
+  padding: 25px;
+  border-radius: 40px; /* More curved edges */
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  position: relative;
+  border: 6px solid black; /* Thick black border */
+  background-clip: padding-box;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Add an inner orange-white border accent */
+.holder-card::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  right: -6px;
+  bottom: -6px;
+  border-radius: 40px; /* Match card curves */
+  padding: 2px;
+  background: linear-gradient(145deg, #ff6f00, #ffffff, #ff8f00); /* Orange-white-orange gradient */
+  z-index: -1;
+}
+
+/* Card header styling */
+.card-header {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+/* Fox-ear shapes for vibe */
+.card-header::before,
+.card-header::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(45deg, #ff8f00, #ff6f00);
+  border-radius: 50% 50% 0 0;
+  transform: rotate(45deg);
+}
+.card-header::before {
+  left: -30px;
+}
+.card-header::after {
+  right: -30px;
+}
+
+/* Logo style (keep your loved rounded look) */
+.logo {
+  width: 90px;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* User photo style */
+.user-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Username style */
+.username {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Role style */
+.role {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffd700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Token balance style */
+.holder-card p {
+  font-size: 16px;
+  margin-top: 8px;
+  color: #f5f5f5;
+}
+
+/* Card wrapper style */
+.holder-card {
+  background: url('/images/fox-fur-texture.png') center/cover no-repeat, linear-gradient(145deg, #ff6f00, #ff8f00);
+  padding: 25px;
+  border-radius: 40px; /* More curved edges */
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  position: relative;
+  border: 6px solid black; /* thick black border */
+  background-clip: padding-box;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Inner orange-white border accent */
+.holder-card::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  right: -6px;
+  bottom: -6px;
+  border-radius: 40px; /* match card curves */
+  padding: 2px;
+  background: linear-gradient(145deg, #ff6f00, #ffffff, #ff8f00);
+  z-index: -1;
+}
+
+/* Card header styling */
+.card-header {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  background: linear-gradient(90deg, #7f00ff, #e100ff); /* Solana purple vibe */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* standard property */
+  color: transparent; /* fallback for non-webkit browsers */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  position: relative;
+}
+
+/* Fox-ear shapes for vibe */
+.card-header::before,
+.card-header::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(45deg, #ff8f00, #ff6f00);
+  border-radius: 50% 50% 0 0;
+  transform: rotate(45deg);
+}
+.card-header::before {
+  left: -30px;
+}
+.card-header::after {
+  right: -30px;
+}
+
+/* Logo style (keep your loved rounded look) */
+.logo {
+  width: 90px;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* User photo style */
+.user-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Username style */
+.username {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Role style */
+.role {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffd700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Token balance style - full line black */
+.holder-card p {
+  font-size: 16px;
+  margin-top: 8px;
+  color: black; /* balance text black */
+}
