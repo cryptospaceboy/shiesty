@@ -805,3 +805,37 @@ h2 {
   margin-top: 8px;
   color: black; /* balance text black */
 }
+
+.holder-card {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  width: 100%;             /* fills container */
+  max-width: 360px;        /* but never exceeds 360px */
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  position: relative;
+  margin: 0 auto;          /* keeps centered */
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .card-header {
+    font-size: 20px; /* shrink title */
+  }
+
+  .username-pill {
+    font-size: 16px;
+    padding: 6px 12px;
+  }
+
+  .role-pill {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  .user-photo {
+    width: 90px;
+    height: 90px;
+  }
+}
